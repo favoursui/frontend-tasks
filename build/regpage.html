@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>British School Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="h-screen">
+    <div class="flex h-screen">
+        <!-- Left side with background image -->
+        <div class="w-3/5 relative overflow-hidden" style="background-image: url('img/bg-landingpage.jpeg'); background-size: 100% 100%; background-position: center; background-repeat: no-repeat;">
+        </div>
+        
+        <!-- Right side with registration form -->
+        <div class="w-2/5 bg-white flex items-center justify-center p-8">
+            <div class="w-full max-w-lg">
+                <!-- Logo -->
+                <div class="text-center mb-8">
+                    <img src="img/British School 1.svg" alt="THE BRITISH SCHOOL" class="mx-auto mb-4" style="max-width: 200px;">
+                </div>
+                
+                <!-- Registration Form Title -->
+                <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">Registration Form</h2>
+                
+                <!-- Form -->
+                <form class="space-y-4">
+                    <!-- First Name and Last Name -->
+                    <div class="flex gap-4">
+                        <div class="w-1/2">
+                            <label class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                            <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="First Name">
+                        </div>
+                        <div class="w-1/2">
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                            <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Last Name">
+                        </div>
+                    </div>
+                    
+                    <!-- Email -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Enter Email</label>
+                        <input type="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Enter Email">
+                    </div>
+                    
+                    <!-- Confirm Email -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Confirm Email</label>
+                        <input type="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Confirm Email">
+                    </div>
+                    
+                    <!-- Phone Number -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                        <input type="tel" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Phone Number">
+                    </div>
+                    
+                    <!-- Token -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Token</label>
+                        <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Token">
+                    </div>
+                    
+                    <!-- Gender -->
+                    <div class="flex gap-4">
+                        <label class="block text-sm font-medium text-gray-700 mb-2"></label>
+                        <div class="flex gap-6">
+                            <label class="flex items-center">
+                                <input type="checkbox" name="gender" value="male" class="mr-2">
+                                <span class="text-sm text-gray-700">Male</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" name="gender" value="female" class="mr-2">
+                                <span class="text-sm text-gray-700">Female</span>
+                            </label>
+                        </div>
+                    
+                    
+                    <!-- Department -->
+                    
+                        <label class="block text-sm font-medium text-gray-700 mb-1"></label>
+                        <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="">Department</option>
+                            
+                        </select>
+                    </div>
+
+                     
+                     <!-- Register Button -->
+                    <div class="mt-8 flex justify-center">
+                        <button type="submit" class=" justify-center w-[250px] bg-blue-600 text-white py-3 px-6 rounded-full font-semibold hover:bg-blue-700 transition duration-200 bg-gradient-to-r from-blue-500 to-yellow-400 text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:scale-105 transition flex items-center gap-2 bg-white text-blue-600 px-6 py-2 rounded-full font-semibold hover:bg-yellow-100 transition">
+                            <a href="dashboard.html">REGISTER</a>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

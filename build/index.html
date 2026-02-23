@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The British School</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .gradient-text {
+      background: linear-gradient(90deg, #1e40af, #eab308, #1e40af, #eab308);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .circle-decoration {
+      position: absolute;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+
+<body class="m-0 p-0 overflow-hidden h-">
+
+  <!-- MAIN CONTAINER -->
+  <div class="flex h-screen">
+
+    <!-- LEFT COLUMN - IMAGE BACKGROUND -->
+    <div class="w-1/2 relative overflow-hidden bg-cover bg-center" style="background-image: url('img/bg-landingpage-left.jpeg');">
+
+      <!-- TOP NAVIGATION -->
+      <div class="flex justify-between items-center p-8 relative z-10">
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-gray-800">
+          <img src="img/British School 1.svg" alt="">
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="flex gap-8 text-gray-700 text-2xl text-">
+          <a href="#" class="hover:text-blue-600 transition">Programs</a>
+          <a href="#" class="hover:text-blue-600 transition">Extra-Curricular</a>
+        </div>
+      </div>
+
+      <!-- MAIN CONTENT -->
+      <div class="px-8 mt-16 relative z-10">
+        <h1 class="text-5xl font-bold leading-tight mb-8 text-8xl">
+          <span class="gradient-text">BETTER</span><br>
+          <span class="gradient-text">FUTURE FOR</span><br>
+          <span class="gradient-text">YOUR KIDS</span>
+        </h1>
+
+        <p class="text-gray-600 mb-8 max-w-lg text-2xl">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+          Ullamcorper augue cras massa facilisis dolor volutpat quam risus. 
+          Sed euismod tortor at nulla ultricies, nec tincidunt.
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="flex items-center gap-6 mb-16">
+          <button class="bg-gradient-to-r from-blue-500 to-yellow-400 text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:scale-105 transition flex items-center gap-2">
+            <i class="fas fa-user"></i>
+            JOIN US TODAY
+          </button>
+
+          <a href="#" class="flex items-center gap-2 text-gray-700 hover:text-blue-600 transition">
+            <i class="fas fa-play-circle"></i>
+            Watch our welcome video
+          </a>
+        </div>
+
+        <!-- BOTTOM LOGOS -->
+        <div class="flex gap-8 items-center">
+          <div class="flex gap-[50px]">
+            <div class="text-center">
+            
+              <span class="text-xs text-gray-600"><img src="img/ielts_4 1IELTS.svg" alt=""></span>
+            </div>
+            <div class="text-center">
+            
+              <span class="text-xs text-gray-600"> <img src="img/toefl.svg" alt=""> </span>
+            </div>
+          </div>    
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN - IMAGE BACKGROUND -->
+    <div class="w-1/2 relative overflow-hidden bg-cover bg-center" style="background-image: url('img/bg-landingpage.jpeg');">
+
+      <!-- TOP NAVIGATION -->
+      <div class="flex justify-between items-center p-8 relative z-20">
+        <!-- Navigation Links -->
+        <div class="flex gap-8 text-white text-2xl">
+          <a href="#" class="hover:text-yellow-300 transition">Our Staff</a>
+          <a href="#" class="hover:text-yellow-300 transition">Gallery</a>
+        </div>
+
+        <!-- Login/Register Button -->
+        <button class=" bg-gradient-to-r from-blue-500 to-yellow-400 text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:scale-105 transition flex items-center gap-2 bg-white text-blue-600 px-6 py-2 rounded-full font-semibold hover:bg-yellow-100 transition">
+          <a href="regpage.html">Login/Register</a>
+        </button>
+      </div>
+
+      <!-- MAIN IMAGE AREA -->
+      <!-- Image is now the background, no additional image needed -->
+
+    </div>
+
+  </div>
+
+</body>
+</html>
